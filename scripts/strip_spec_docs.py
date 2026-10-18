@@ -10,6 +10,8 @@ Requires the `stellar` CLI on PATH.
 """
 import json, subprocess, sys
 
+import utils.transport
+import utils.session
 def leb_read(d, i):
     r = s = 0
     while True:
